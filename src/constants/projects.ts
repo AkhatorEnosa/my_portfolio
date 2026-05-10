@@ -32,6 +32,14 @@ export const PROJECTS = [
         url: "https://wrotenote.netlify.app/",
         group: "web applications",
         construction: false
+    }, {
+        title: "TradrJourney",
+        image: "https://ik.imagekit.io/btlflc5goc/tradrjourney/tradrjourney.png?updatedAt=1777030242968",
+        description: "TradrJourney is a minimalist, high-performance trade journal for disciplined traders. It transforms raw data into actionable insights through interactive analytics and a visual calendar, stripping away distractions to focus on pattern recognition and performance mastery. Whether you day trade or invest long-term, it’s your essential companion for data-driven growth.",
+        tag: ["NextJs", "TailwindCSS" ,"Supabase"],
+        url: "https://tradrjourney.netlify.app/",
+        group: "web applications",
+        construction: false
     },
     {
         title: "Shaup",
