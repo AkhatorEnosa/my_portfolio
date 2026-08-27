@@ -94,7 +94,8 @@ const Modal = ({ imgSrc, alt, desc, index } : { imgSrc: string, desc: string, al
                 whileInView={{ opacity: 1, y: 0 }}
                 animate={{ opacity: 1, y: 0, scale: 1 }}
                 transition={{ duration: 0.5 }}
-                className={show ? "lg:h-[100vh] z-40" : `w-fit group-hover:cursor-pointer scale-50 transition-all duration-300 z-20`}
+                className={show ? "lg:h-[100vh] z-40" : `w-fit group-hover:cursor-pointer scale-50 transition-all duration-300 z-20`
+                }
             />
         </motion.div>
     )

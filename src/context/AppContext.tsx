@@ -1,4 +1,4 @@
-import React, { createContext, ReactNode, useEffect, useState } from 'react'
+import React, { createContext, ReactNode, useEffect, useMemo, useState } from 'react'
 
 export const AppContext = createContext<{
   theme: string;
@@ -87,7 +87,7 @@ export function AppProvider({ children } : { children: ReactNode }) {
       };
     }, []);
   
-    useEffect(() => {
+    useMemo(() => {
       localStorage.setItem('theme', theme); // Save theme to localStorage
 
       const savedTheme = localStorage.getItem('theme'); // Retrieve saved theme from localStorage
@@ -98,7 +98,7 @@ export function AppProvider({ children } : { children: ReactNode }) {
       document.documentElement.classList.toggle('dark', initialTheme === 'dark');
 
     }
-    , [theme, selectedSection])
+    , [theme])
     
   return (
     <AppContext.Provider value={{
