@@ -1,4 +1,4 @@
-import CV from '../assets/files/osakhogba_cv.pdf';
+import CV from '../assets/files/OsakhogbaAkhator.pdf';
 
 export const SOCIALLINKS = [
     {

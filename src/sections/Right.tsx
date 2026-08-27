@@ -3,17 +3,17 @@ import { useContext, useEffect } from "react";
 import { AppContext } from "../context/AppContext";
 import { LANGUAGES } from "../constants/languages";
 import { FRAMEWORKS } from "../constants/frameworks";
-import Skills from "../components/Skills";
 import { TOOL_LIST } from "../constants/tools";
 import { SOFT_SKILLS } from "../constants/softskills";
 import { TABS } from "../constants/tabs";
 import { PROJECTS } from "../constants/projects";
-import ProjectCard from "../components/ProjectCard";
-import TabButton from "../components/TabButton";
 import { GALLERY } from "../constants/gallery";
-import Modal from "../components/Modal";
 import { BACKEND_LIST } from "../constants/backend";
 import { SERVICES } from "../constants/services";
+import Skills from "../components/Skills";
+import ProjectCard from "../components/ProjectCard";
+import TabButton from "../components/TabButton";
+import Modal from "../components/Modal";
 import ServiceCard from "../components/ServiceCard";
 import FAQ from "./Faq";
 
@@ -200,13 +200,14 @@ const Right = () => {
                                 key={index}
                                 title={tab.title}
                                 index={tab.id}
+                                icon={tab.icon}
                             />
                         ))}
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 gap-10 xl:gap-4">
                         {
                             PROJECTS.map((project, index) => (
-                                (project.group === groupBy || groupBy === "all") && <ProjectCard key={index} title={project.title} imgSrc={project.image} tech={project.tag || []} url={project.url} desc={project.description} construction={project.construction}/>
+                                (project.group.includes(groupBy) || groupBy === "all") && <ProjectCard key={index} title={project.title} imgSrc={project.image} tech={project.tag || []} url={project.url} desc={project.description} construction={project.construction}/>
                             ))
                         }
                     </div>
@@ -228,8 +229,8 @@ const Right = () => {
                     
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 h-fit mt-5">
                     {
-                        GALLERY.map((item) => (
-                            <Modal imgSrc={item.img} desc={item.desc} alt={item.img+"alt"} index={item.id}/>
+                        GALLERY.map((item, index) => (
+                            <Modal key={index} imgSrc={item.img} desc={item.desc} alt={item.img+"alt"} index={item.id}/>
                         ))
                     }
                 </div>

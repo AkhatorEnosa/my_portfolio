@@ -21,7 +21,7 @@ export const PROJECTS = [
         description: "A dynamic and interactive social media platform built with React, Redux Toolkit, React Query, and Supabase. Featuring seamless state management, real-time updates, and secure user authentication, this platform delivers a modern and scalable social experience. Connect, share, and engage like never before! 🚀",
         tag: ["ReactJS", "Tanstack Query", "Redux Toolkit", "TailwindCSS", "Supabase"],
         url: "https://soozeer.netlify.app/",
-        group: "web applications",
+        group: ["web applications", "featured"],
         construction: false
     },
     {
@@ -30,7 +30,7 @@ export const PROJECTS = [
         description: "wroteNote is an application meticulously crafted to mirror the spirit of Google Keep, thoughtfully designed to provide users with a swift and seamless platform for capturing their ideas and thoughts with exceptional ease and efficiency, unencumbered by unnecessary complexities.",
         tag: ["ReactJS", "TailwindCSS", "Tanstack Query", "Redux Toolkit", "Supabase"],
         url: "https://wrotenote.netlify.app/",
-        group: "web applications",
+        group: ["web applications", "featured"],
         construction: false
     }, {
         title: "TradrJourney",
@@ -38,7 +38,7 @@ export const PROJECTS = [
         description: "TradrJourney is a minimalist, high-performance trade journal for disciplined traders. It transforms raw data into actionable insights through interactive analytics and a visual calendar, stripping away distractions to focus on pattern recognition and performance mastery. Whether you day trade or invest long-term, it’s your essential companion for data-driven growth.",
         tag: ["NextJs", "TailwindCSS" ,"Supabase"],
         url: "https://tradrjourney.netlify.app/",
-        group: "web applications",
+        group: ["web applications", "featured"],
         construction: false
     },
     {
@@ -47,7 +47,7 @@ export const PROJECTS = [
         description: "An Online Shopping platform to demo a seamless shopping experience. It features a user-friendly interface, allowing customers to browse products, add items to their cart, and proceed to checkout with ease. The platform is designed to enhance the online shopping experience, making it efficient and enjoyable.",
         tag: ["ReactJS", "TailwindCSS", "API", "Motion"],
         url: "https://shaup.netlify.app/",
-        group: "web applications",
+        group: ["web applications"],
         construction: false
     },
     {
@@ -56,7 +56,7 @@ export const PROJECTS = [
         description: "A fun and interactive word game where players unscramble letters to form words. Built with ReactJS, it offers a clean interface and engaging gameplay.",
         tag: ["ReactJS", "TailwindCSS", "API"],
         url: "https://prizquiz.netlify.app/",
-        group: "web applications",
+        group: ["web applications"],
         construction: false
     },
     {
@@ -65,7 +65,7 @@ export const PROJECTS = [
         description: "A user-friendly web application designed to simplify splitting bills between two or more people, including optional tip calculations. Built with HTML, CSS, and JavaScript, it offers a clean and intuitive interface for quick and accurate bill division.",
         tag: ["Html", "CSS", "Javascript"],
         url: "https://splitify.netlify.app/",
-        group: "web applications",
+        group: ["web applications"],
         construction: false
     },
     {
@@ -74,7 +74,7 @@ export const PROJECTS = [
         description: "A platform built with ReactJS that integrates TMDB's API to display movie details, trailers, ratings, and recommendations. Designed for ease of use, it offers a clean and efficient way to explore films.",
         tag: ["ReactJS", "TailwindCSS", "Appwrite"],
         url: "https://moovees.netlify.app/",
-        group: "websites",
+        group: ["websites"],
         construction: false
     },
     // {
@@ -92,7 +92,7 @@ export const PROJECTS = [
       description: "This is a website that could be scaled for delivering fresh, high-quality ingredients and delicious dishes to your doorstep. From classic favorites to exciting new flavors, our culinary experts ensure every meal meets the highest standards of taste and quality with unmatched convenience.",
       tag: ["ReactJS", "TailwindCSS"],
       url: "https://foodsc.netlify.app/",
-      group: "websites",
+      group: ["websites"],
       construction: false
     },
     {
@@ -101,7 +101,7 @@ export const PROJECTS = [
         description: "A web application is a geolocation tool that converts IP addresses into detailed location data, including city, country, time zone, and currency. Built with precision and user-friendliness in mind, it provides accurate and instant results for developers, businesses, and curious users alike.",
         tag: ["ReactJS", "TailwindCSS", "API"],
         url: "https://lokateur.netlify.app/",
-        group: "web applications",
+        group: ["web applications"],
         construction: false
     },
     {
@@ -110,7 +110,7 @@ export const PROJECTS = [
         description: "A sleek and responsive product page designed to showcase items with detailed descriptions, and high-quality images. Built to enhance the shopping experience, it ensures seamless navigation and quick purchasing decisions.",
         tag: ["ReactJS", "TailwindCSS"],
         url: "https://kickrs.netlify.app/",
-        group: "web applications",
+        group: ["web applications"],
         construction: false
     },
     // {
@@ -128,7 +128,7 @@ export const PROJECTS = [
         description: "The idea that birthed this project is to assist couples in determining if their genotypes are compatible for their future children. Designed with simplicity and accuracy in mind, it provides quick insights to support informed family planning decisions.",
         tag: ["Html", "CSS", "Javascript"],
         url: "https://akhatorenosa.github.io/genotype_match_checker",
-        group: "web applications",
+        group: ["web applications"],
         construction: false
     },
     {
@@ -137,7 +137,7 @@ export const PROJECTS = [
         description: "A centralized platform for managing and displaying patient data, designed to streamline workflows and improve care delivery. Built with ReactJS and integrated with a robust API, it ensures seamless functionality.",
         tag: ["html", "css", "javascript", "TailwindCSS", "API"],
         url: "https://techkare.netlify.app/",
-        group: "web applications",
+        group: ["web applications"],
         construction: false
     },
     {
@@ -146,7 +146,7 @@ export const PROJECTS = [
         description: "Micro interactions for a Todo checklist designed by @pixelbyayo on X",
         tag: ["Typescript", "ReactJS", "TailwindCSS", "Motion"],
         url: "https://checkleest.netlify.app/",
-        group: "micro interactions",
+        group: ["micro interactions"],
         construction: false
     },
     {
@@ -155,7 +155,7 @@ export const PROJECTS = [
         description: "A wallet with card micro interactions inspired by @UIbyBiba on X",
         tag: ["Typescript", "ReactJS", "TailwindCSS", "Motion"],
         url: "https://walletity.netlify.app/",
-        group: "micro interactions",
+        group: ["micro interactions"],
         construction: false
     },
     // {

@@ -20,7 +20,7 @@ export const AppContext = createContext<{
   setSelectedSection: () => {},
   tabIndex: 0,
   setTabIndex: () => {},
-  groupBy: 'all',
+  groupBy: 'featured',
   setGroupBy: () => {},
   isScrolled: false,
   setIsScrolled: () => {},
@@ -42,7 +42,7 @@ const result = lastPartOfUrl.slice(1)
 export function AppProvider({ children } : { children: ReactNode }) {
     const [theme, setTheme] = useState(localStorage.getItem('theme') || 'dark')
     const [selectedSection, setSelectedSection] = useState(localStorage.getItem('section') ? localStorage.getItem('section') : result)
-    const [groupBy, setGroupBy] = useState("all")
+    const [groupBy, setGroupBy] = useState("featured")
     const [tabIndex, setTabIndex] = useState(0)
     const [isScrolled, setIsScrolled] = useState(false)
 
@@ -62,7 +62,7 @@ export function AppProvider({ children } : { children: ReactNode }) {
       } else {
         setIsScrolled(false)
       }
-      console.log(scrollThreshold)
+      // console.log(scrollThreshold)
       // console.log(window.innerHeight)
     }
   
