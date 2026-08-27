@@ -14,6 +14,7 @@ import Skills from "../components/Skills";
 import ProjectCard from "../components/ProjectCard";
 import TabButton from "../components/TabButton";
 import Modal from "../components/Modal";
+import ProjectModal from "../components/ProjectModal";
 import ServiceCard from "../components/ServiceCard";
 import FAQ from "./Faq";
 
@@ -207,10 +208,15 @@ const Right = () => {
                     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 gap-10 xl:gap-4">
                         {
                             PROJECTS.map((project, index) => (
-                                (project.group.includes(groupBy) || groupBy === "all") && <ProjectCard key={index} title={project.title} imgSrc={project.image} tech={project.tag || []} url={project.url} desc={project.description} construction={project.construction}/>
+                                (project.group.includes(groupBy) || groupBy === "all") && <ProjectCard key={index} index={index} title={project.title} imgSrc={project.image} tech={project.tag || []} url={project.url} desc={project.description} construction={project.construction}/>
                             ))
                         }
                     </div>
+
+                    {/* Project Detail Modals */}
+                    {PROJECTS.map((project, index) => (
+                        <ProjectModal key={index} project={{ ...project, index }} />
+                    ))}
                 </div>
             </motion.div>
             
