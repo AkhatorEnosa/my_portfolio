@@ -104,7 +104,7 @@ const Left = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.5 }}
               className="text-xl lg:text-2xl text-indigo-500 dark:text-green-400 uppercase"
-            >a Frontend Developer</motion.p>
+            >Web Developer</motion.p>
             <motion.p
               initial={{ opacity: 0, y: 50 }}
               animate={{ opacity: 1, y: 0 }}
